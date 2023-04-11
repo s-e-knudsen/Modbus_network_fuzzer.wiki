@@ -44,3 +44,8 @@ You will se a lot of errors like connection closed, resetting target process etc
 ![sql lite 2](https://user-images.githubusercontent.com/5167692/231170104-2540585b-4940-45ad-b52c-4389ef371005.png)
 
 
+When you click on the _blob_ the data that was sent is shown on the right. This is shown in the figure below. 
+
+![sql lite 3](https://user-images.githubusercontent.com/5167692/231173713-cfbeeadd-9f61-401c-94de-982804205271.png)
+
+Thats it - happy fuzzing  :-)  
