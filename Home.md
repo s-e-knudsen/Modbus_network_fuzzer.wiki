@@ -29,8 +29,18 @@ The picture below shows the web interface for a fuzzer running.
  
 ![webui](https://user-images.githubusercontent.com/5167692/231165504-9b07ea22-2a10-4fa9-8618-c738a5f4f812.png)
 
-### Using the SQL Lite log information
+### Using the SQL Lite logging information
 Boofuzz that the Modbus fuzzer uses as the core fuzzer implements a SQL Lite database for logging. The Mudbus fuzzer uses this to inspect the fuzzing process.
 
-So when a crash reboot or other happens due to  
+So when a crash, reboot or other event happens due to the fuzzing it is possible to back and inspect the database to find out what event did the crash, reboot or other event. The data will be stored in a database file in the sub-folder bofuzz-results from where you run the fuzzer. The database can be opened with a SQL Lite browser or other database browser or editor. In this I use the SQL Lite browser.
+ 
+![sql lite 1](https://user-images.githubusercontent.com/5167692/231168668-4cb77bf0-5132-4453-aed0-315d29d0439e.png)
+
+Here a selected the browse data and selected the type = steps
+
+To find the crash look from the bottom and up. 
+You will se a lot of errors like connection closed, resetting target process etc. But keep going and look for a type = send right after a info that is sending xx bytes. This is shown in the fugue below. 
+       
+![sql lite 2](https://user-images.githubusercontent.com/5167692/231170104-2540585b-4940-45ad-b52c-4389ef371005.png)
+
 
