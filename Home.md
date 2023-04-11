@@ -7,6 +7,11 @@ After you have downloaded the code from the GitHub page run the following i a te
 
 _python3 -m pip install -r requirements.txt_
 
+It is now ready to be started. 
+
+### Running the fuzzer
+ 
+
 
 
 
