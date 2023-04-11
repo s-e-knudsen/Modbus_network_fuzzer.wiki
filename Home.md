@@ -23,7 +23,11 @@ An example of the command is shown below
 _Python3 modbus.py 10.10.10.10 502_
 
 ### The web interface
+When the fuzzer is started a web interface is started in addition to the console log where it is running. The web interface will be running on 127.0.0.1:26000 for the first session running. If you run multiple fuzzers the second uses 127.0.0.1:26001 etc. 
 
+The picture below shows the web interface for a fuzzer running. 
+ 
+![webui](https://user-images.githubusercontent.com/5167692/231165504-9b07ea22-2a10-4fa9-8618-c738a5f4f812.png)
 
 ### Using the SQL Lite log information
 Boofuzz that the Modbus fuzzer uses as the core fuzzer implements a SQL Lite database for logging. The Mudbus fuzzer uses this to inspect the fuzzing process.
