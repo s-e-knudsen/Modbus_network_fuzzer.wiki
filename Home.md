@@ -22,5 +22,11 @@ An example of the command is shown below
  
 _Python3 modbus.py 10.10.10.10 502_
 
+### The web interface
 
+
+### Using the SQL Lite log information
+Boofuzz that the Modbus fuzzer uses as the core fuzzer implements a SQL Lite database for logging. The Mudbus fuzzer uses this to inspect the fuzzing process.
+
+So when a crash reboot or other happens due to  
 
