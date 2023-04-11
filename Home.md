@@ -10,8 +10,17 @@ _python3 -m pip install -r requirements.txt_
 It is now ready to be started. 
 
 ### Running the fuzzer
- 
+The fuzzer is using arguments that is needed on the command line (when running the python file).
+The structure is shown below. 
 
+_python3 modbus.py IP Port_
+
+The IP parameter it the IP address of the modbus device you want to fuzz. 
+The Port parameter is the port number the modbus protocol is running on the device, normally port 502.
+
+An example of the command is shown below
+ 
+_Python3 modbus.py 10.10.10.10 502_
 
 
 
